@@ -1,5 +1,4 @@
-# Sales Data Analysis Using Microsoft Excel
-
+# FreshMart Nigeria Sales Review 2025
 ## Project Overview
 This project involves analysing sales data using Microsoft Excel to identify business performance, sales trends and opportunities for improvement.
 

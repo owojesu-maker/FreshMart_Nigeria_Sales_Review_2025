@@ -1,5 +1,3 @@
-# FreshMart_Nigeria_Sales_Review_2025
-FreshMart Nigeria Sales Review 2025 Project Using Microsoft Excel
 # Sales Data Analysis Using Microsoft Excel
 
 ## Project Overview
@@ -12,7 +10,7 @@ This project involves analysing sales data using Microsoft Excel to identify bus
 - PivotCharts
 - Conditional Formatting
 - Data Validation
-- Dashboard
+- Interactive Dashboard
 
 ## Project Activities
 - Data cleaning and preparation
@@ -20,10 +18,15 @@ This project involves analysing sales data using Microsoft Excel to identify bus
 - Sales performance analysis
 - Branch performance analysis
 - Product performance analysis
-- Dashboard creation
+- Dashboard development
+
+## Project Files
+- FreshMart_Nigeria_Sales_Review_2025 – Complete Excel analysis and dashboard.
+- Dashboard.pdf – PDF presentation of the dashboard.
 
 ## Project Objective
-To transform raw sales data into meaningful insights that support better business decisions.
+To transform raw sales data into meaningful business insights that support better decision-making.
 
 ## Conclusion
-This project demonstrates my practical Microsoft Excel skills and my ability to analyse data and communicate business insights.
+This project demonstrates my practical Excel data analysis skills and ability to turn raw data into useful business insights.
+insights.
